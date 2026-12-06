@@ -71,6 +71,10 @@ Client work is under NDA, so projects are described by domain and country.
 - **Health-education marketplace.** React, TypeScript and TanStack Query: course builder, referral and discount cart logic, subscription plan admin, four languages.
 - **Hospital management system, internal showcase.** Built most of it: a NestJS, Prisma and PostgreSQL API with state machines, JWT and OTP auth, role-based access, BullMQ jobs, plus the React admin site.
 
+## Open source
+
+- **[claude-cv-kit](https://github.com/khoa252000/claude-cv-kit).** The Claude Code kit I use for my own job applications: a skill that tailors a CV to a job description on Sonnet, a render script with deterministic checks, and an Opus reviewer agent that checks every claim against evidence before anything is exported.
+
 ## Side projects
 
 - **Mooru.** A Chrome extension for managing tabs and sessions (Manifest V3, vanilla JavaScript, no dependencies), live on the Chrome Web Store.
