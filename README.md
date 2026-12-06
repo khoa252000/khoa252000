@@ -31,7 +31,7 @@ What sets my work apart is how I use AI: I don't just prompt, I build the agents
 |---|---|
 | **Custom Claude Code agents and skills** | An API contract checker, a front-end reviewer, QA and translation guards, and a bug-fix workflow, used on a live client project |
 | **MCP integrations** | Agents connected to Playwright for browser QA, Figma for designs and ClickUp for tasks |
-| **Super Agents** (internal tool) | A control panel over the Claude Code CLI: live timeline of tool calls, subagents and API cost. Microsoft Teams requests arrive through Power Automate and wait for human approval before an agent runs |
+| **Agent control panel** (internal tool, private) | A web panel over the Claude Code CLI: live timeline of tool calls, subagents and API cost. Microsoft Teams requests arrive through Power Automate and wait for human approval before an agent runs |
 | **Multi-agent delivery** | A team of 5 Claude Code agents used to build a case-study platform, plus large-scale browser QA through Playwright MCP |
 | **Guardrails** | A knowledge base whose entries point to the source code, read-only triage, untrusted input fenced against prompt injection, and no bypassing of tool permissions |
 
@@ -74,10 +74,12 @@ Client work is under NDA, so projects are described by domain and country.
 ## Open source
 
 - **[claude-cv-kit](https://github.com/khoa252000/claude-cv-kit).** The Claude Code kit I use for my own job applications: a skill that tailors a CV to a job description on Sonnet, a render script with deterministic checks, and an Opus reviewer agent that checks every claim against evidence before anything is exported.
+- **[super-agents](https://github.com/khoa252000/super-agents).** A tiny Windows tray companion for Claude, written in C#: live plan usage, a pace forecast for the session and weekly limits, and Claude Code token activity, in one executable under 100 KB.
+- **[mooru](https://github.com/khoa252000/mooru).** A Chrome extension for saving and restoring tab sessions (Manifest V3, vanilla JavaScript, no dependencies), with search, undo and JSON backups.
+- **[attesta-scanner](https://github.com/khoa252000/attesta-scanner).** A free scanner that checks a store's public pages for EU green-claim wording (Next.js, TypeScript, rule-based detection with an SSRF guard).
 
-## Side projects
+## Other side projects
 
-- **Mooru.** A Chrome extension for managing tabs and sessions (Manifest V3, vanilla JavaScript, no dependencies), live on the Chrome Web Store.
 - **Shop automation.** Python scripts for a small homemade-jelly shop: a Facebook post scheduler on the Graph API that never posts twice, and an image generator for the posts.
 - **Multi-agent video pipeline.** Claude Code agents and skills that research, script, caption and render short videos (Python, Three.js).
 
