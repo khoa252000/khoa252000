@@ -32,7 +32,7 @@ What sets my work apart is how I use AI: I don't just prompt, I build the agents
 | **Custom Claude Code agents and skills** | An API contract checker, a front-end reviewer, QA and translation guards, and a bug-fix workflow, used on a live client project |
 | **MCP integrations** | Agents connected to Playwright for browser QA, Figma for designs and ClickUp for tasks |
 | **Agent control panel** (internal tool, private) | A web panel over the Claude Code CLI: live timeline of tool calls, subagents and API cost. Microsoft Teams requests arrive through Power Automate and wait for human approval before an agent runs |
-| **Multi-agent delivery** | A team of 5 Claude Code agents used to build a case-study platform, plus large-scale browser QA through Playwright MCP |
+| **Multi-agent delivery** | Set up the back end, admin front end and deployment of a case-study platform built with a team of 5 Claude Code agents, plus Playwright MCP browser QA across 51 routes of a demo app |
 | **Guardrails** | A knowledge base whose entries point to the source code, read-only triage, untrusted input fenced against prompt injection, and no bypassing of tool permissions |
 
 **Learning now:** Claude API, tool calling, RAG, AI evals, n8n.
@@ -74,7 +74,7 @@ Client work is under NDA, so projects are described by domain and country.
 ## Open source
 
 - **[claude-cv-kit](https://github.com/khoa252000/claude-cv-kit).** The Claude Code kit I use for my own job applications: a skill that tailors a CV to a job description on Sonnet, a render script with deterministic checks, and an Opus reviewer agent that checks every claim against evidence before anything is exported.
-- **[super-agents](https://github.com/khoa252000/super-agents).** A tiny Windows tray companion for Claude, written in C#: live plan usage, a pace forecast for the session and weekly limits, and Claude Code token activity, in one executable under 100 KB.
+- **[super-agents](https://github.com/khoa252000/super-agents).** A tiny Windows tray companion for Claude, written in C# (a personal project, separate from the internal control panel above): live plan usage, a pace forecast for the session and weekly limits, and Claude Code token activity, in one executable under 100 KB.
 - **[mooru](https://github.com/khoa252000/mooru).** A Chrome extension for saving and restoring tab sessions (Manifest V3, vanilla JavaScript, no dependencies), with search, undo and JSON backups.
 - **[attesta-scanner](https://github.com/khoa252000/attesta-scanner).** A free scanner that checks a store's public pages for EU green-claim wording (Next.js, TypeScript, rule-based detection with an SSRF guard).
 
